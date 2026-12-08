@@ -64,14 +64,17 @@ class Product {
     private String name;
     private double price;
     private int stockQuantity;
+    private String description;
 
     public Product() {}
 
-    public Product(String name, double price, int stockQuantity) { 
-        this.name = name; 
+    public Product(String name, double price, int stockQuantity, String description) { 
+        this.name = name;
         this.price = price;
         this.stockQuantity = stockQuantity;
+        this.description = description;
     }
+    
     
     // Getters and Setters
     public Long getId() { return id; }
@@ -83,6 +86,9 @@ class Product {
     
     public int getStockQuantity() { return stockQuantity; }
     public void setStockQuantity(int stockQuantity) { this.stockQuantity = stockQuantity; }
+
+    public String getDescription() { return description; }
+    public void setDescription(String description) { this.description = description; }
 }
 
 interface ProductRepository extends JpaRepository<Product, Long> {}
