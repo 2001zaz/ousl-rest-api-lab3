@@ -24,7 +24,6 @@ jobs:
         with:
           java-version: '17'
           distribution: 'temurin'
-          cache: 'maven'
 
       # Note: Ensure SONAR_TOKEN is added to your GitHub Repo Secrets
       - name: SonarCloud SAST Scan
